@@ -1,0 +1,6 @@
+{
+  "name": "MOREPUKUR BYAM SAMITI - Club Fee Management",
+  "description": "Club membership and monthly fee management system with late fine calculation, dynamic QR cash payment verification, digital ID cards, and administrative audit logs for MOREPUKUR BYAM SAMITI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

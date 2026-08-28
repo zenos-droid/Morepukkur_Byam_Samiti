@@ -1,0 +1,2058 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_1",
+      "phoneNumber": "9830011221",
+      "fullName": "Subrata Ghosh",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.eEsSoze7H1TR.W/NUnVd/QnAp.V2J98i",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "memberId": "MBS-A-101",
+      "joinDate": "2024-01-01",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "usr_admin_2",
+      "phoneNumber": "9830011222",
+      "fullName": "Anupam Mukherjee",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.eEsSoze7H1TR.W/NUnVd/QnAp.V2J98i",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "memberId": "MBS-A-102",
+      "joinDate": "2024-01-01",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "usr_admin_3",
+      "phoneNumber": "9830011223",
+      "fullName": "Debashis Roy",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.eEsSoze7H1TR.W/NUnVd/QnAp.V2J98i",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "memberId": "MBS-A-103",
+      "joinDate": "2024-02-01",
+      "createdAt": "2024-02-01T00:00:00.000Z",
+      "updatedAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "usr_admin_4",
+      "phoneNumber": "9830011224",
+      "fullName": "Sourav Banerjee",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.eEsSoze7H1TR.W/NUnVd/QnAp.V2J98i",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "memberId": "MBS-A-104",
+      "joinDate": "2024-03-01",
+      "createdAt": "2024-03-01T00:00:00.000Z",
+      "updatedAt": "2024-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "usr_admin_5",
+      "phoneNumber": "9830011225",
+      "fullName": "Tarun Sengupta",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.eEsSoze7H1TR.W/NUnVd/QnAp.V2J98i",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "memberId": "MBS-A-105",
+      "joinDate": "2024-03-15",
+      "createdAt": "2024-03-15T00:00:00.000Z",
+      "updatedAt": "2024-03-15T00:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_1",
+      "phoneNumber": "9876543210",
+      "fullName": "Rahul Karmakar",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1001",
+      "joinDate": "2026-01-01",
+      "createdAt": "2026-01-01T10:00:00.000Z",
+      "updatedAt": "2026-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_2",
+      "phoneNumber": "9876543211",
+      "fullName": "Souvik Das",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1002",
+      "joinDate": "2026-02-01",
+      "createdAt": "2026-02-01T10:00:00.000Z",
+      "updatedAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_3",
+      "phoneNumber": "9876543212",
+      "fullName": "Amitava Bhattacharya",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1003",
+      "joinDate": "2026-03-01",
+      "createdAt": "2026-03-01T10:00:00.000Z",
+      "updatedAt": "2026-03-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_4",
+      "phoneNumber": "9876543213",
+      "fullName": "Pritam Samanta",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1004",
+      "joinDate": "2026-04-01",
+      "createdAt": "2026-04-01T10:00:00.000Z",
+      "updatedAt": "2026-04-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_5",
+      "phoneNumber": "9876543214",
+      "fullName": "Biplab Mondal",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1005",
+      "joinDate": "2026-05-01",
+      "createdAt": "2026-05-01T10:00:00.000Z",
+      "updatedAt": "2026-05-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_6",
+      "phoneNumber": "9876543215",
+      "fullName": "Ayan Chakraborty",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1006",
+      "joinDate": "2026-06-01",
+      "createdAt": "2026-06-01T10:00:00.000Z",
+      "updatedAt": "2026-06-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_7",
+      "phoneNumber": "9876543216",
+      "fullName": "Dipankar Paul",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "ACTIVE",
+      "memberId": "MBS-M-1007",
+      "joinDate": "2026-07-01",
+      "createdAt": "2026-07-01T10:00:00.000Z",
+      "updatedAt": "2026-07-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_mem_8",
+      "phoneNumber": "9876543217",
+      "fullName": "Rajesh Sen",
+      "passwordHash": "$2b$10$TN2pt7uPgfV3C2EcTa6J.ehvDnOM5znZmZqV0yabnP0r4gwPyAuBC",
+      "role": "MEMBER",
+      "status": "INACTIVE",
+      "memberId": "MBS-M-1008",
+      "joinDate": "2026-01-01",
+      "createdAt": "2026-01-01T10:00:00.000Z",
+      "updatedAt": "2026-01-01T10:00:00.000Z"
+    }
+  ],
+  "feeSettings": [
+    {
+      "id": "fee_initial_2026",
+      "baseFee": 200,
+      "effectiveFrom": "2024-01",
+      "changedByAdminId": "usr_admin_1",
+      "changedByAdminName": "Subrata Ghosh",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "monthlyDues": [
+    {
+      "id": "due_usr_mem_1_2026-01",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 1,
+      "year": 2026,
+      "monthKey": "2026-01",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-01",
+      "paidAt": "2026-01-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-02",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 2,
+      "year": 2026,
+      "monthKey": "2026-02",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-02",
+      "paidAt": "2026-02-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-03",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 3,
+      "year": 2026,
+      "monthKey": "2026-03",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-03",
+      "paidAt": "2026-03-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-04",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 4,
+      "year": 2026,
+      "monthKey": "2026-04",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-04",
+      "paidAt": "2026-04-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-05",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 5,
+      "year": 2026,
+      "monthKey": "2026-05",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-05",
+      "paidAt": "2026-05-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-06",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-06",
+      "paidAt": "2026-06-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-07",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_1_2026-07",
+      "paidAt": "2026-07-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_1_2026-08",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_2_2026-02",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 2,
+      "year": 2026,
+      "monthKey": "2026-02",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-02",
+      "paidAt": "2026-02-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_2_2026-03",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 3,
+      "year": 2026,
+      "monthKey": "2026-03",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-03",
+      "paidAt": "2026-03-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_2_2026-04",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 4,
+      "year": 2026,
+      "monthKey": "2026-04",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-04",
+      "paidAt": "2026-04-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_2_2026-05",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 5,
+      "year": 2026,
+      "monthKey": "2026-05",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-05",
+      "paidAt": "2026-05-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_2_2026-06",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-06",
+      "paidAt": "2026-06-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_2_2026-07",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-07",
+      "paidAt": "2026-07-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_2_2026-08",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_2_2026-08",
+      "paidAt": "2026-08-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_3_2026-03",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "month": 3,
+      "year": 2026,
+      "monthKey": "2026-03",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_3_2026-03",
+      "paidAt": "2026-03-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_3_2026-04",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "month": 4,
+      "year": 2026,
+      "monthKey": "2026-04",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_3_2026-04",
+      "paidAt": "2026-04-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_3_2026-05",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "month": 5,
+      "year": 2026,
+      "monthKey": "2026-05",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_3_2026-05",
+      "paidAt": "2026-05-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_3_2026-06",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_3_2026-07",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_3_2026-08",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_4_2026-04",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "month": 4,
+      "year": 2026,
+      "monthKey": "2026-04",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_4_2026-04",
+      "paidAt": "2026-04-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_4_2026-05",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "month": 5,
+      "year": 2026,
+      "monthKey": "2026-05",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_4_2026-05",
+      "paidAt": "2026-05-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_4_2026-06",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_4_2026-06",
+      "paidAt": "2026-06-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_4_2026-07",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_4_2026-07",
+      "paidAt": "2026-07-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_4_2026-08",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_4_2026-08",
+      "paidAt": "2026-08-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_5_2026-05",
+      "userId": "usr_mem_5",
+      "memberId": "MBS-M-1005",
+      "memberName": "Biplab Mondal",
+      "memberPhone": "9876543214",
+      "month": 5,
+      "year": 2026,
+      "monthKey": "2026-05",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_5_2026-05",
+      "paidAt": "2026-05-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_5_2026-06",
+      "userId": "usr_mem_5",
+      "memberId": "MBS-M-1005",
+      "memberName": "Biplab Mondal",
+      "memberPhone": "9876543214",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_5_2026-06",
+      "paidAt": "2026-06-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_5_2026-07",
+      "userId": "usr_mem_5",
+      "memberId": "MBS-M-1005",
+      "memberName": "Biplab Mondal",
+      "memberPhone": "9876543214",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_5_2026-08",
+      "userId": "usr_mem_5",
+      "memberId": "MBS-M-1005",
+      "memberName": "Biplab Mondal",
+      "memberPhone": "9876543214",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_6_2026-06",
+      "userId": "usr_mem_6",
+      "memberId": "MBS-M-1006",
+      "memberName": "Ayan Chakraborty",
+      "memberPhone": "9876543215",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_6_2026-06",
+      "paidAt": "2026-06-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_6_2026-07",
+      "userId": "usr_mem_6",
+      "memberId": "MBS-M-1006",
+      "memberName": "Ayan Chakraborty",
+      "memberPhone": "9876543215",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_6_2026-07",
+      "paidAt": "2026-07-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_6_2026-08",
+      "userId": "usr_mem_6",
+      "memberId": "MBS-M-1006",
+      "memberName": "Ayan Chakraborty",
+      "memberPhone": "9876543215",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_6_2026-08",
+      "paidAt": "2026-08-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_7_2026-07",
+      "userId": "usr_mem_7",
+      "memberId": "MBS-M-1007",
+      "memberName": "Dipankar Paul",
+      "memberPhone": "9876543216",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_7_2026-07",
+      "paidAt": "2026-07-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_7_2026-08",
+      "userId": "usr_mem_7",
+      "memberId": "MBS-M-1007",
+      "memberName": "Dipankar Paul",
+      "memberPhone": "9876543216",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_8_2026-01",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 1,
+      "year": 2026,
+      "monthKey": "2026-01",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_8_2026-01",
+      "paidAt": "2026-01-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_8_2026-02",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 2,
+      "year": 2026,
+      "monthKey": "2026-02",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_8_2026-02",
+      "paidAt": "2026-02-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_8_2026-03",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 3,
+      "year": 2026,
+      "monthKey": "2026-03",
+      "baseFeeSnapshot": 200,
+      "status": "PAID",
+      "paymentId": "pay_usr_mem_8_2026-03",
+      "paidAt": "2026-03-10T11:30:00.000Z",
+      "paidAmount": 200,
+      "finePaid": 0,
+      "paymentMethod": "CASH",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh"
+    },
+    {
+      "id": "due_usr_mem_8_2026-04",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 4,
+      "year": 2026,
+      "monthKey": "2026-04",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_8_2026-05",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 5,
+      "year": 2026,
+      "monthKey": "2026-05",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_8_2026-06",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 6,
+      "year": 2026,
+      "monthKey": "2026-06",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_8_2026-07",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 7,
+      "year": 2026,
+      "monthKey": "2026-07",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    },
+    {
+      "id": "due_usr_mem_8_2026-08",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "month": 8,
+      "year": 2026,
+      "monthKey": "2026-08",
+      "baseFeeSnapshot": 200,
+      "status": "UNPAID",
+      "paymentId": null,
+      "paidAt": null,
+      "paidAmount": null,
+      "finePaid": null,
+      "paymentMethod": null,
+      "confirmedByAdminId": null,
+      "confirmedByAdminName": null
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_1787680477077_291e5819",
+      "receiptNumber": "MBS-REC-2026-1032",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-08"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-08",
+          "monthName": "August 2026",
+          "baseFee": 200,
+          "fine": 100,
+          "total": 300,
+          "lateDays": 10
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 100,
+      "totalAmount": 300,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-08-25T17:54:37.077Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "REVERSED",
+      "qrSessionId": "qrs_1787680475022_8af26fe8",
+      "reversedAt": "2026-08-25T17:54:39.158Z",
+      "reversedByAdminId": "usr_admin_1",
+      "reversedByAdminName": "Subrata Ghosh",
+      "reversalReason": "Smoke test reversal"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-01",
+      "receiptNumber": "MBS-REC-2026-1001",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-01"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-01",
+          "monthName": "January 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-01-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-02",
+      "receiptNumber": "MBS-REC-2026-1002",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-02"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-02",
+          "monthName": "February 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-02-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-03",
+      "receiptNumber": "MBS-REC-2026-1003",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-03"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-03",
+          "monthName": "March 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-03-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-04",
+      "receiptNumber": "MBS-REC-2026-1004",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-04"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-04",
+          "monthName": "April 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-04-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-05",
+      "receiptNumber": "MBS-REC-2026-1005",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-05"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-05",
+          "monthName": "May 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-05-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-06",
+      "receiptNumber": "MBS-REC-2026-1006",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-06"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-06",
+          "monthName": "June 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-06-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_1_2026-07",
+      "receiptNumber": "MBS-REC-2026-1007",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-07"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-07",
+          "monthName": "July 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-07-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-02",
+      "receiptNumber": "MBS-REC-2026-1008",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-02"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-02",
+          "monthName": "February 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-02-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-03",
+      "receiptNumber": "MBS-REC-2026-1009",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-03"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-03",
+          "monthName": "March 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-03-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-04",
+      "receiptNumber": "MBS-REC-2026-1010",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-04"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-04",
+          "monthName": "April 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-04-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-05",
+      "receiptNumber": "MBS-REC-2026-1011",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-05"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-05",
+          "monthName": "May 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-05-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-06",
+      "receiptNumber": "MBS-REC-2026-1012",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-06"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-06",
+          "monthName": "June 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-06-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-07",
+      "receiptNumber": "MBS-REC-2026-1013",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-07"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-07",
+          "monthName": "July 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-07-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_2_2026-08",
+      "receiptNumber": "MBS-REC-2026-1014",
+      "userId": "usr_mem_2",
+      "memberId": "MBS-M-1002",
+      "memberName": "Souvik Das",
+      "memberPhone": "9876543211",
+      "monthKeys": [
+        "2026-08"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-08",
+          "monthName": "August 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-08-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_3_2026-03",
+      "receiptNumber": "MBS-REC-2026-1015",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "monthKeys": [
+        "2026-03"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-03",
+          "monthName": "March 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-03-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_3_2026-04",
+      "receiptNumber": "MBS-REC-2026-1016",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "monthKeys": [
+        "2026-04"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-04",
+          "monthName": "April 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-04-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_3_2026-05",
+      "receiptNumber": "MBS-REC-2026-1017",
+      "userId": "usr_mem_3",
+      "memberId": "MBS-M-1003",
+      "memberName": "Amitava Bhattacharya",
+      "memberPhone": "9876543212",
+      "monthKeys": [
+        "2026-05"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-05",
+          "monthName": "May 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-05-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_4_2026-04",
+      "receiptNumber": "MBS-REC-2026-1018",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "monthKeys": [
+        "2026-04"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-04",
+          "monthName": "April 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-04-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_4_2026-05",
+      "receiptNumber": "MBS-REC-2026-1019",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "monthKeys": [
+        "2026-05"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-05",
+          "monthName": "May 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-05-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_4_2026-06",
+      "receiptNumber": "MBS-REC-2026-1020",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "monthKeys": [
+        "2026-06"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-06",
+          "monthName": "June 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-06-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_4_2026-07",
+      "receiptNumber": "MBS-REC-2026-1021",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "monthKeys": [
+        "2026-07"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-07",
+          "monthName": "July 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-07-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_4_2026-08",
+      "receiptNumber": "MBS-REC-2026-1022",
+      "userId": "usr_mem_4",
+      "memberId": "MBS-M-1004",
+      "memberName": "Pritam Samanta",
+      "memberPhone": "9876543213",
+      "monthKeys": [
+        "2026-08"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-08",
+          "monthName": "August 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-08-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_5_2026-05",
+      "receiptNumber": "MBS-REC-2026-1023",
+      "userId": "usr_mem_5",
+      "memberId": "MBS-M-1005",
+      "memberName": "Biplab Mondal",
+      "memberPhone": "9876543214",
+      "monthKeys": [
+        "2026-05"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-05",
+          "monthName": "May 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-05-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_5_2026-06",
+      "receiptNumber": "MBS-REC-2026-1024",
+      "userId": "usr_mem_5",
+      "memberId": "MBS-M-1005",
+      "memberName": "Biplab Mondal",
+      "memberPhone": "9876543214",
+      "monthKeys": [
+        "2026-06"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-06",
+          "monthName": "June 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-06-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_6_2026-06",
+      "receiptNumber": "MBS-REC-2026-1025",
+      "userId": "usr_mem_6",
+      "memberId": "MBS-M-1006",
+      "memberName": "Ayan Chakraborty",
+      "memberPhone": "9876543215",
+      "monthKeys": [
+        "2026-06"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-06",
+          "monthName": "June 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-06-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_6_2026-07",
+      "receiptNumber": "MBS-REC-2026-1026",
+      "userId": "usr_mem_6",
+      "memberId": "MBS-M-1006",
+      "memberName": "Ayan Chakraborty",
+      "memberPhone": "9876543215",
+      "monthKeys": [
+        "2026-07"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-07",
+          "monthName": "July 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-07-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_6_2026-08",
+      "receiptNumber": "MBS-REC-2026-1027",
+      "userId": "usr_mem_6",
+      "memberId": "MBS-M-1006",
+      "memberName": "Ayan Chakraborty",
+      "memberPhone": "9876543215",
+      "monthKeys": [
+        "2026-08"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-08",
+          "monthName": "August 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-08-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_7_2026-07",
+      "receiptNumber": "MBS-REC-2026-1028",
+      "userId": "usr_mem_7",
+      "memberId": "MBS-M-1007",
+      "memberName": "Dipankar Paul",
+      "memberPhone": "9876543216",
+      "monthKeys": [
+        "2026-07"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-07",
+          "monthName": "July 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-07-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_8_2026-01",
+      "receiptNumber": "MBS-REC-2026-1029",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "monthKeys": [
+        "2026-01"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-01",
+          "monthName": "January 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-01-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_8_2026-02",
+      "receiptNumber": "MBS-REC-2026-1030",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "monthKeys": [
+        "2026-02"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-02",
+          "monthName": "February 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-02-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "pay_usr_mem_8_2026-03",
+      "receiptNumber": "MBS-REC-2026-1031",
+      "userId": "usr_mem_8",
+      "memberId": "MBS-M-1008",
+      "memberName": "Rajesh Sen",
+      "memberPhone": "9876543217",
+      "monthKeys": [
+        "2026-03"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-03",
+          "monthName": "March 2026",
+          "baseFee": 200,
+          "fine": 0,
+          "total": 200,
+          "lateDays": 0
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 0,
+      "totalAmount": 200,
+      "paymentMethod": "CASH",
+      "paymentDate": "2026-03-10T11:30:00.000Z",
+      "confirmedByAdminId": "usr_admin_1",
+      "confirmedByAdminName": "Subrata Ghosh",
+      "status": "COMPLETED"
+    }
+  ],
+  "qrSessions": [
+    {
+      "id": "qrs_1787680445289_4d4b849f",
+      "token": "mbs_pay_0ed4e7fe343c57d1a015890691450c8793ca",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-08"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-08",
+          "monthName": "August 2026",
+          "baseFee": 200,
+          "fine": 100,
+          "total": 300,
+          "lateDays": 10
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 100,
+      "totalAmount": 300,
+      "status": "CANCELLED",
+      "createdAt": "2026-08-25T17:54:05.287Z",
+      "expiresAt": "2026-08-25T18:09:05.287Z"
+    },
+    {
+      "id": "qrs_1787680475022_8af26fe8",
+      "token": "mbs_pay_0b8587a72b5324fe94add3b9e30c9290d8c4",
+      "userId": "usr_mem_1",
+      "memberId": "MBS-M-1001",
+      "memberName": "Rahul Karmakar",
+      "memberPhone": "9876543210",
+      "monthKeys": [
+        "2026-08"
+      ],
+      "breakdown": [
+        {
+          "monthKey": "2026-08",
+          "monthName": "August 2026",
+          "baseFee": 200,
+          "fine": 100,
+          "total": 300,
+          "lateDays": 10
+        }
+      ],
+      "totalBaseFee": 200,
+      "totalFine": 100,
+      "totalAmount": 300,
+      "status": "USED",
+      "createdAt": "2026-08-25T17:54:35.020Z",
+      "expiresAt": "2026-08-25T18:09:35.020Z",
+      "usedAt": "2026-08-25T17:54:37.077Z",
+      "usedByAdminId": "usr_admin_1"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log_1787907100064_fjb6h",
+      "action": "LOGIN",
+      "actorId": "usr_admin_1",
+      "actorName": "Subrata Ghosh",
+      "actorRole": "ADMIN",
+      "details": "User logged in from phone 9830011221",
+      "timestamp": "2026-08-28T08:51:40.064Z"
+    },
+    {
+      "id": "log_1787680479182_wowqa",
+      "action": "PAYMENT_REVERSED",
+      "actorId": "usr_admin_1",
+      "actorName": "Subrata Ghosh",
+      "actorRole": "ADMIN",
+      "targetId": "pay_1787680477077_291e5819",
+      "details": "Reversed payment MBS-REC-2026-1032 (₹300 for Rahul Karmakar). Reason: Smoke test reversal",
+      "timestamp": "2026-08-25T17:54:39.182Z"
+    },
+    {
+      "id": "log_1787680477094_rhv7e",
+      "action": "PAYMENT_CONFIRMED",
+      "actorId": "usr_admin_1",
+      "actorName": "Subrata Ghosh",
+      "actorRole": "ADMIN",
+      "targetId": "pay_1787680477077_291e5819",
+      "details": "Confirmed cash payment of ₹300 (2026-08) for Rahul Karmakar (MBS-M-1001). Receipt: MBS-REC-2026-1032",
+      "timestamp": "2026-08-25T17:54:37.094Z"
+    },
+    {
+      "id": "log_1787680472973_svu35",
+      "action": "LOGIN",
+      "actorId": "usr_mem_1",
+      "actorName": "Rahul Karmakar",
+      "actorRole": "MEMBER",
+      "details": "User logged in from phone 9876543210",
+      "timestamp": "2026-08-25T17:54:32.973Z"
+    },
+    {
+      "id": "log_1787680470665_g6xdt",
+      "action": "LOGIN",
+      "actorId": "usr_admin_1",
+      "actorName": "Subrata Ghosh",
+      "actorRole": "ADMIN",
+      "details": "User logged in from phone 9830011221",
+      "timestamp": "2026-08-25T17:54:30.665Z"
+    },
+    {
+      "id": "log_1787680441186_9ys6e",
+      "action": "LOGIN",
+      "actorId": "usr_mem_1",
+      "actorName": "Rahul Karmakar",
+      "actorRole": "MEMBER",
+      "details": "User logged in from phone 9876543210",
+      "timestamp": "2026-08-25T17:54:01.186Z"
+    },
+    {
+      "id": "log_1787680436853_lsp6a",
+      "action": "LOGIN",
+      "actorId": "usr_admin_1",
+      "actorName": "Subrata Ghosh",
+      "actorRole": "ADMIN",
+      "details": "User logged in from phone 9830011221",
+      "timestamp": "2026-08-25T17:53:56.853Z"
+    },
+    {
+      "id": "log_seed_1",
+      "action": "SYSTEM_INITIALIZED",
+      "actorId": "usr_admin_1",
+      "actorName": "Subrata Ghosh",
+      "actorRole": "ADMIN",
+      "details": "MOREPUKUR BYAM SAMITI fee management system initialized with base fee ₹200.",
+      "timestamp": "2024-01-01T00:00:00.000Z"
+    }
+  ]
+}
