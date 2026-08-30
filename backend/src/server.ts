@@ -19,11 +19,24 @@ async function startServer() {
   const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
 
   // Global Middlewares
+  const allowedOrigins = [
+    'http://localhost:5173',
+    'https://morepukur-byam-samiti-frontend-k27jdtp-zenos-droids-projects.vercel.app',
+    process.env.CLIENT_URL,
+  ].filter(Boolean);
+
   app.use(
     cors({
-      origin: process.env.NODE_ENV === 'production' ? true : CLIENT_URL,
+      origin: (origin, callback) => {
+        if (!origin || allowedOrigins.includes(origin)) {
+          callback(null, true);
+        } else {
+          callback(new Error(`CORS blocked for origin: ${origin}`));
+        }
+      },
       credentials: true,
     })
+
   );
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
